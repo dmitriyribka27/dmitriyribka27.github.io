@@ -135,3 +135,5 @@
 - **2026-11-29, KADR WEB v2:** approved redesign implemented: compact hero, layered original catalogue/cart screenshots with entrance and hover, Bento 8 features with SVG icons, localized A4 quantity/volume-discount demo (1–50, 2 GEL / 1.80 GEL from 10; snapshot-based, no order), original gallery ratios and zoom, reduced motion support, renamed old tab KADR OPS. All other project renderers untouched. Syntax and price boundary arithmetic checked; browser/device QA pending.
 
 - **2026-11-29, KADR WEB v3 architecture:** replaced tech chips with interactive 5-node map, animated active connection, accessible selection/arrow controls, RU/EN/KA descriptions and actual excerpts read from KADR repo (catalog.html, style.css, cart.js, consent.js); GitHub Pages links to published site. Scoped responsive CSS, reduced-motion handling. JS syntax passed; source excerpts matched actual files. Browser/device QA pending.
+
+- **2026-11-29, KADR WEB v3.1:** removed both outbound links from architecture explorer in all languages; real source excerpts, interactive controls and primary website CTA retained. JS syntax passed.
