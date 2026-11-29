@@ -137,3 +137,5 @@
 - **2026-11-29, KADR WEB v3 architecture:** replaced tech chips with interactive 5-node map, animated active connection, accessible selection/arrow controls, RU/EN/KA descriptions and actual excerpts read from KADR repo (catalog.html, style.css, cart.js, consent.js); GitHub Pages links to published site. Scoped responsive CSS, reduced-motion handling. JS syntax passed; source excerpts matched actual files. Browser/device QA pending.
 
 - **2026-11-29, KADR WEB v3.1:** removed both outbound links from architecture explorer in all languages; real source excerpts, interactive controls and primary website CTA retained. JS syntax passed.
+
+- **2026-11-29, KADR WEB v3.2:** replaced generic WhatsApp icon with recognizable filled brand silhouette using currentColor, retained lime palette and updated feature heading RU/EN/KA to order discussion. JS syntax passed; browser visual QA pending.
