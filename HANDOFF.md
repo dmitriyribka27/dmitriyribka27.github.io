@@ -141,3 +141,5 @@
 - **2026-11-29, KADR WEB v3.2:** replaced generic WhatsApp icon with recognizable filled brand silhouette using currentColor, retained lime palette and updated feature heading RU/EN/KA to order discussion. JS syntax passed; browser visual QA pending.
 
 - **2026-12-02, VELORA case:** added first DIGITAL tab, RU/EN/KA, five original supplied WebP screenshots, demo homepage and S04 property CTA, feature overview, technical stack. Current VELORA HTML footer explicitly identifies illustrative objects and no actual transactions; case labelled concept, no invented client results. Existing cases preserved. JS syntax and tab/panel order checked; browser QA pending. Five Drive transfer copies created.
+
+- **2026-12-02, VELORA v1.1:** redesigned only features and technology sections. Scoped Bento tiles, SVG icons, screenshot accents, interactive budget/deal/favourites demo using eight current demo-properties.json records, separate localStorage key, five-node interactive architecture with RU/EN/KA copy, active pulses, keyboard controls and reduced-motion support. Hero and gallery retained, no outbound repository links. JS syntax passed; browser/device QA pending.
