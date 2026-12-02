@@ -147,3 +147,5 @@
 - **2026-12-02, VELORA:** removed redundant illustrative-listings notice from portfolio in all languages per user request; concept status retained, standalone VELORA website unchanged. JS syntax passed.
 
 - **2026-12-02, VELORA v1.2:** compact six-tile feature grid with miniature catalogue, interactive illustrative heart (separate from actual demo favorites), request flow and device diagram; smaller uncropped screenshots. Hero paired desktop homepage with labelled mobile placeholder; interface section paired desktop catalogue and labelled mobile placeholder. Other original screenshots retained in assets. Removed property CTA. Future DIGITAL website case standard: desktop + mobile in hero and interface section, original aspect ratios, one primary website CTA, compact feature visuals, interactive architecture, no direct repo links. Mobile slots await actual screenshots; JS syntax passed, browser QA pending.
+
+- **2026-12-02:** replaced emoji-prone external CTA arrows in KADR WEB and VELORA with monochrome SVG arrows; matched VELORA features heading to KADR lime accent in RU/EN/KA. JS syntax passed; browser QA pending.
