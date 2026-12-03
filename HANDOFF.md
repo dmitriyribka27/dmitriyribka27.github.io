@@ -157,3 +157,5 @@
 - **2026-12-03, MONO portfolio polish:** tightened hero; metric hover; structured independent-development story; currency grid and feature tags; visible fixed-example parser breakdown; all five mockups in gallery with MONO-only lightbox navigation/captions; architecture layer roles and local-first accent; licence benefits and issue/sign/verify diagram; explicit roadmap label and branded closing CTA. RU/EN/KA. Other cases unchanged; shared lightbox extension scoped to MONO previews. JS syntax passed; browser/iPhone QA pending. Product version remains 3.1.5.
 
 - **2026-12-03, MONO visual refinement:** spacing around metrics and rules, three-step editorial story, currency glyphs and feature SVG icons, interactive four-node architecture with animated links and keyboard selection. RU/EN/KA, MONO only. Syntax passed; browser QA pending.
+
+- **2026-12-03:** removed coffee cup (sochi-ai-food-1.png) from DESIGN food photography gallery and cover selection; remaining three original images retained. Gallery count derives from HTML. Asset retained in repository; no other cases changed.
