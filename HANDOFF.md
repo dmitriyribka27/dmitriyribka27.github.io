@@ -159,3 +159,5 @@
 - **2026-12-03, MONO visual refinement:** spacing around metrics and rules, three-step editorial story, currency glyphs and feature SVG icons, interactive four-node architecture with animated links and keyboard selection. RU/EN/KA, MONO only. Syntax passed; browser QA pending.
 
 - **2026-12-03:** removed coffee cup (sochi-ai-food-1.png) from DESIGN food photography gallery and cover selection; remaining three original images retained. Gallery count derives from HTML. Asset retained in repository; no other cases changed.
+
+- **2026-12-04:** holiday promo −20% on DEV-01/02/03 and QR-01/02/03 base development only, through 31 Dec Georgia time. Base prices checked against live price sheet, unchanged. Shared holiday-promo.js switch and date window, homepage banner, catalog badges/filter, old/new prices, configurator and order text. Price and add-on arithmetic and expiry checks passed; JS syntax passed. Static fallback retains regular prices if configurator fails. Browser/device QA pending.
